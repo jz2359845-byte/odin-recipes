@@ -1,0 +1,30 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+p, h4{
+    margin: 20px;
+    border: 1px solid;
+    padding: 10px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+ul{
+    margin: 20px;
+    padding-bottom: 10px;
+}
+
+ol{
+    margin: 20px;
+    padding: 10px;
+}
+
+.recipie-title, .ingredients{
+    margin: 10px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    background-color: rgb(224, 221, 221);
+    padding: 10px;
+    border-radius: 10px;
+}
